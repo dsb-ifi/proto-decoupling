@@ -1,0 +1,28 @@
+batch_size = 256
+epochs = 400
+
+arch = "resnet50"
+n_components = 65536
+momentum_teacher = 0.99
+drop_path_rate = 0.1
+embed_dim = 256
+
+global_crops_scale = [0.2, 1.0]
+local_crops_scale = [0.05, 0.2]
+local_crops_number = 6
+
+optimizer = "lars"
+lr = 0.3
+warmup_epochs = 0
+weight_decay = 1.0e-06
+weight_decay_end = 1.0e-06
+min_lr = 0.0048
+clip_grad = 3.0
+use_bn_in_head = true 
+
+compute_dtype = "torch.bfloat16"
+regularization_strength = 1
+smoothing_factor_end = 0.5
+use_partitioning = true
+n_partitions = 128
+
